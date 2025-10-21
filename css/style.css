@@ -74,3 +74,21 @@ tr:nth-child(even) {
 .btn-del:hover {
     background: #ffe3e3;
 }
+
+/* Agrupa TC + botón */
+.tc-group {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+}
+
+/* Botón "Cargar TC" */
+#cargar-tc {
+    white-space: nowrap;
+}
+
+/* Accesibilidad de foco */
+button:focus, input:focus {
+    outline: 2px solid #4a90e2;
+    outline-offset: 2px;
+}
